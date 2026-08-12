@@ -10,7 +10,7 @@ Blue Iris already has a web UI and a JSON API, but neither is something an LLM a
 
 - "Is the front door camera actually seeing anything right now, or is it stuck on the no-signal placeholder?"
 - "Show me what the driveway camera saw at 6pm yesterday."
-- "Who showed up at the front door today?" (Blue Iris's own AI recognition results are in the alert log's `memo` field, e.g. `"Rahi:74%"`)
+- "Who showed up at the front door today?" (Blue Iris's own AI recognition results are in the alert log's `memo` field, e.g. `"John:74%"`)
 - "Pan the workshop camera left for a second and grab a frame."
 
 ## Tools
