@@ -1,0 +1,27 @@
+[project]
+name = "blueiris-mcp"
+version = "0.1.0"
+description = "MCP server for Blue Iris NVR: camera status, snapshots, clip/alert archive search, and PTZ control"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.2.0,<2.0.0",
+    "httpx>=0.27.0",
+]
+
+[project.scripts]
+blueiris-mcp = "blueiris_mcp.server:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pytest-asyncio>=0.24", "respx>=0.21"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/blueiris_mcp"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
